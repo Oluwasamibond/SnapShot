@@ -1,0 +1,6 @@
+{
+  "databaseURL": "https://Oluwasamibond-s-workspace-u8h7dn.us-east-1.xata.sh/db/SnapShot",
+  "codegen": {
+    "output": "src/xata.ts"
+  }
+}
